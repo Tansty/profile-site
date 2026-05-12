@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>个人简历与项目作品集</title>
+    <meta
+      name="description"
+      content="个人简历与项目作品集，展示 Java 后端、Python、AI Agent、RAG、Multi-Agent 和 Web 项目经历。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="nav" aria-label="主导航">
+        <a href="#top" class="brand">Portfolio</a>
+        <div class="nav-links">
+          <a href="#resume">简历</a>
+          <a href="#experience">实习经历</a>
+          <a href="#projects">项目作品</a>
+          <a href="#contact">联系</a>
+        </div>
+      </nav>
+
+      <section class="hero-inner">
+        <div class="hero-copy-block">
+          <p class="eyebrow">Java 后端 / Python / AI 应用实践</p>
+          <h1>Backend & AI Portfolio</h1>
+          <p class="hero-copy">
+            Java 后端开发方向，持续实践数据链路、风控治理、自动化工具、Multi-Agent 应用和 Web 产品化落地。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#resume">查看网页简历</a>
+            <a class="button secondary" href="#projects">浏览项目</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="项目焦点">
+          <div class="showcase-header">
+            <span>Featured Work</span>
+            <strong>Portfolio</strong>
+          </div>
+          <div class="showcase-main">
+            <p>核心方向</p>
+            <h2>后端工程能力 + AI 应用落地</h2>
+          </div>
+          <div class="showcase-list">
+            <div>
+              <span>01</span>
+              <p>高并发营销链路、Kafka 异步处理、Redis 防重</p>
+            </div>
+            <div>
+              <span>02</span>
+              <p>企业知识库问答、检索增强、多模型路由</p>
+            </div>
+            <div>
+              <span>03</span>
+              <p>旅行规划、内容生成、金融分析等项目作品</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section resume" id="resume">
+        <div class="section-head">
+          <p class="eyebrow">Resume</p>
+          <h2>网页化简历</h2>
+          <p>以后端工程经验为主线，突出高并发处理、数据链路、风控治理、RAG 和 Multi-Agent 应用实践。</p>
+        </div>
+
+        <div class="resume-grid">
+          <aside class="profile-panel" id="contact">
+            <h3>联系方式</h3>
+            <dl>
+              <div>
+                <dt>邮箱</dt>
+                <dd><a href="mailto:tanstyztz@qq.com">tanstyztz@qq.com</a></dd>
+              </div>
+            </dl>
+
+            <h3>能力关键词</h3>
+            <div class="tags">
+              <span>Java 后端</span>
+              <span>Python</span>
+              <span>Spring / CRUD</span>
+              <span>MySQL</span>
+              <span>Redis</span>
+              <span>Kafka</span>
+              <span>LangGraph</span>
+              <span>LangChain</span>
+              <span>RAG</span>
+              <span>MCP</span>
+              <span>Streamlit</span>
+              <span>Docker</span>
+            </div>
+          </aside>
+
+          <div class="resume-main">
+            <article class="block">
+              <h3>教育背景</h3>
+              <div class="timeline-item compact">
+                <div>
+                  <h4>浙江理工大学</h4>
+                  <p>计算机技术</p>
+                </div>
+                <time>2023.09 - 2026.06</time>
+              </div>
+              <div class="timeline-item compact">
+                <div>
+                  <h4>浙大宁波理工学院</h4>
+                  <p>计算机科学与技术</p>
+                </div>
+                <time>2019.09 - 2023.06</time>
+              </div>
+            </article>
+
+            <article class="block" id="experience">
+              <h3>实习经历</h3>
+              <div class="timeline">
+                <section class="timeline-item">
+                  <div class="item-title">
+                    <div>
+                      <h4>比心 APP</h4>
+                      <p>Java 后端开发</p>
+                    </div>
+                    <time>2025.05 - 至今</time>
+                  </div>
+                  <ul>
+                    <li>生日营销系统：通过网易大数据平台提取 20W+ 生日用户数据，结合火山引擎完成人群限制过滤至每日 4000-5000 用户；基于 Kafka + 线程池批量处理数据，结合 Redis 分布式锁与唯一索引防重复发放，实现短信、IM、优惠券等礼包异步发放，并发处理性能提升约 60%。</li>
+                    <li>AI 延迟单识别能力：基于 Kafka 订单事件流接入 Dify 大模型工作流，在接单后 5 分钟内完成 IM 语义实时识别，判断是否存在“非即时履约共识”，为即时风控与录屏告警提供降权依据。</li>
+                    <li>大神治理体系建设：主导研发全链路履约治理体系，针对转单与未录屏行为，基于 Kafka 异步驱动构建订单全生命周期自动化巡检机制；集成游戏进程监测、外设活跃度及 IM 语义识别构建多模态识别矩阵，推动核心品类录屏合规率从 76.8% 提升至 95%。</li>
+                  </ul>
+                </section>
+
+                <section class="timeline-item">
+                  <div class="item-title">
+                    <div>
+                      <h4>微医集团</h4>
+                      <p>Java 后端开发</p>
+                    </div>
+                    <time>2024.04 - 2024.08</time>
+                  </div>
+                  <ul>
+                    <li>智能解析：通过 OCR + 自研算法替代大模型提取病历字段，响应速度由 10s 降至 5s 内，接口调用成本减少 50%。</li>
+                    <li>性能优化：通过批量查询与数据分组减少 MySQL 访问次数，提升接口响应效率。</li>
+                    <li>系统稳定性提升：定位线上 Full GC 频繁问题，通过堆内存调优与 GC 参数配置优化提升服务稳定性。</li>
+                  </ul>
+                </section>
+
+                <section class="timeline-item">
+                  <div class="item-title">
+                    <div>
+                      <h4>恒生电子股份有限公司</h4>
+                      <p>Java 后端开发</p>
+                    </div>
+                    <time>2024.02 - 2024.04</time>
+                  </div>
+                  <ul>
+                    <li>黑名单推送机制优化：重构原始全量推送逻辑，支持道琼斯黑名单按日断点续传，系统超时失败率降低 70%+。</li>
+                    <li>风险数据管理模块开发：基于自研查询框架封装客户风险信息 CRUD 能力，支持 10+ 种风控因子配置。</li>
+                    <li>系统联调与测试支持：参与三方系统对接联调与功能验证，系统故障率降低 40%，保障跨系统数据一致性与落库准确性。</li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-head">
+          <p class="eyebrow">Portfolio</p>
+          <h2>项目作品</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="card-top">
+              <span>Multi-Agent 应用</span>
+              <strong>2026.03 - 2026.04</strong>
+            </div>
+            <h3>智能旅行规划助手系统</h3>
+            <p>基于 LangGraph Multi-Agents 架构设计规划、执行、总结、反馈 4 个专业 Agent 协同工作流，实现 ReAct 循环 + Plan-then-Execute 双模式执行策略。</p>
+            <ul>
+              <li>通过 MCP 协议集成 12306 火车票、高德地图路线/酒店/天气、八字黄历等实时数据服务。</li>
+              <li>使用 Qwen3.5-plus 完成信息提取、工具决策和方案生成。</li>
+              <li>开发 Streamlit Web 界面，支持多轮对话、用户画像管理和聊天历史持久化。</li>
+            </ul>
+            <div class="tags"><span>LangGraph</span><span>MCP</span><span>RAG</span><span>Streamlit</span></div>
+          </article>
+
+          <article class="project-card featured">
+            <div class="card-top">
+              <span>企业 RAG</span>
+              <strong>2025.06 - 2025.08</strong>
+            </div>
+            <h3>企业内部知识库问答平台</h3>
+            <p>参与企业知识库问答平台建设，覆盖 Query Rewrite、子问题拆分、意图识别、多通道召回、Rerank 和多模型路由高可用。</p>
+            <ul>
+              <li>建设 RAG 主链路，增强复杂问题理解能力。</li>
+              <li>实现意图定向检索 + 全局向量兜底的多通道召回机制。</li>
+              <li>在 RoutingLLMService 中落地模型优先级、失败切换和熔断恢复。</li>
+            </ul>
+            <div class="tags"><span>RAG</span><span>Query Rewrite</span><span>Rerank</span><span>LLM Routing</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top"><span>金融数据工具</span><strong>qqq</strong></div>
+            <h3>QQQ / 纳斯达克100基金入场助手</h3>
+            <p>面向国内基金投资者的本地网页工具，跟踪 QQQ 趋势、回撤、RSI、目标仓位和资产配置，输出买入建议、候选基金和历史复盘。</p>
+            <div class="tags"><span>Python</span><span>Docker</span><span>数据分析</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top"><span>内容自动化</span><strong>xhs_content_agent</strong></div>
+            <h3>XHS Content Agent</h3>
+            <p>小红书 AI 内容助手，覆盖竞品数据采集、爆款分析、选题生成、文案与配图生成、发布和飞书同步。</p>
+            <div class="tags"><span>FastAPI</span><span>OpenAI</span><span>Playwright</span><span>飞书</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top"><span>AI 健康产品</span><strong>fat</strong></div>
+            <h3>FatCoach 减肥定制师</h3>
+            <p>Multi-Agent 个性化减脂教练系统设计，覆盖画像录入、饮食运动方案、长期记忆、RAG、管理后台和可靠性方案。</p>
+            <div class="tags"><span>Vue 3</span><span>FastAPI</span><span>ChromaDB</span><span>MCP</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top"><span>前后端业务系统</span><strong>checkin</strong></div>
+            <h3>签证 Check-in Web</h3>
+            <p>签证相关前后端项目，前端采用 Vue 3、TypeScript、Vite、Pinia 和 Element Plus，配合后端服务完成业务流程与数据交互。</p>
+            <div class="tags"><span>Vue 3</span><span>TypeScript</span><span>后端接口</span><span>Element Plus</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top"><span>微信小程序</span><strong>saiboHunang</strong></div>
+            <h3>今天速查 / 传统历法小程序</h3>
+            <p>趣味传统历法微信小程序，使用 lunar-javascript 处理农历、黄历等传统历法信息。</p>
+            <div class="tags"><span>小程序</span><span>JavaScript</span><span>lunar-javascript</span></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Personal Portfolio</p>
+      <a href="#top">回到顶部</a>
+    </footer>
+  </body>
+</html>
